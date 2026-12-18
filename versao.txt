@@ -1,4 +1,4 @@
-versao=5.7
+versao=5.8
 arquivo=GARIMPO.exe
-tamanho=457728
-sha256=289baf4f09c8d2a97aa595450dafe1a87e7b889f9ff8ba48f08791197dbb099b
+tamanho=462336
+sha256=5ec5a96f9551622f90c2f479cc76c549eaa99f37f38a26712dbec504436635ac
